@@ -1,0 +1,131 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f1f1f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.background {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* Gradiente suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+/* Container do formulário */
+.form-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 650px;
+  transform: translateY(-10%);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #ff7e5f;
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* Estilo para os grupos de inputs */
+.input-group {
+  margin-bottom: 25px;
+}
+
+/* Estilo para labels */
+label {
+  display: block;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* Estilo para os inputs e textarea */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: border 0.3s ease-in-out, box-shadow 0.3s ease;
+}
+
+/* Efeito de foco nos campos */
+input:focus, textarea:focus {
+  border: 2px solid #ff7e5f;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 126, 95, 0.6);
+}
+
+/* Textarea com mais altura */
+textarea {
+  resize: vertical;
+  height: 120px;
+}
+
+/* Botão de submit */
+.submit-btn {
+  background-color: #ff7e5f;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #feb47b;
+  transform: translateY(-3px);
+}
+
+.submit-btn:active {
+  transform: translateY(2px);
+}
+
+/* Adicionar um pouco de espaçamento nas entradas */
+input, textarea, button {
+  margin-top: 8px;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+  .form-container {
+    padding: 30px;
+    width: 90%;
+  }
+}
